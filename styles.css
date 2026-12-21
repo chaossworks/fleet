@@ -428,3 +428,103 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* FLEET ANIMATION */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 125px;
+}
+
+.fleet-animation {
+  position: absolute;
+  bottom: 15px;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.fleet-lane {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 110px;
+  width: max-content;
+  white-space: nowrap;
+}
+
+.fleet-lane span {
+  display: inline-block;
+  font-size: 27px;
+  line-height: 1;
+  filter: saturate(1.35);
+}
+
+.lane-one {
+  top: 2px;
+  animation: fleet-right 32s linear infinite;
+}
+
+.lane-two {
+  top: 32px;
+  animation: fleet-left 38s linear infinite;
+}
+
+.lane-three {
+  top: 62px;
+  animation: fleet-right 45s linear infinite;
+}
+
+.lane-two span:nth-child(even) {
+  transform: scaleX(-1);
+}
+
+.lane-one span:nth-child(odd) {
+  font-size: 31px;
+}
+
+.lane-three span {
+  font-size: 22px;
+}
+
+@keyframes fleet-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@keyframes fleet-left {
+  from {
+    transform: translateX(100vw);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (max-width: 650px) {
+  .fleet-animation {
+    height: 75px;
+  }
+
+  .fleet-lane {
+    gap: 75px;
+  }
+
+  .fleet-lane span {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fleet-animation {
+    display: none;
+  }
+}
