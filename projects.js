@@ -19,6 +19,17 @@ const projects = [
     architecture: ""
   },
   {
+    name: "gradkit",
+    type: "web application",
+    description: "a gradkit.",
+    url: "https://gradkit.netlify.app/",
+    github: "https://github.com/chaossworks/gradkit",
+    diagram: "https://gitdiagram.com/chaossworks/gradkit",
+    launchDate: "2026-12-13",
+    preview: "assets/gradkit.png",
+    architecture: ""
+  },
+  {
     name: "churner",
     type: "machine learning",
     description: "A machine learning project focused on customer churn prediction.",
