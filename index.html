@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A timeline of projects and experiments built by chaos.">
+  <title>chaos — projects i've built</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <a class="brand" href="#home">chaos<span>.</span></a>
+      <nav>
+        <a href="#timeline">Projects</a>
+        <a href="#github">GitHub</a>
+        <a href="https://chaossss.netlify.app/" target="_blank" rel="noopener noreferrer">Personal archive</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <p class="eyebrow">A RUNNING RECORD</p>
+        <h1>Things I've built.</h1>
+        <p class="hero-copy">A collection of websites, experiments and ideas I've brought to life on the internet.</p>
+        <p class="hero-note">New projects first. Older experiments further down.</p>
+      </section>
+
+      <section class="timeline-section" id="timeline">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE BUILD LOG</p>
+            <h2>Project timeline</h2>
+          </div>
+          <span class="count" id="project-count">04 projects</span>
+        </div>
+        <div id="timeline-list" class="timeline"></div>
+      </section>
+
+      <section class="github-section" id="github">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">BEHIND THE BUILDS</p>
+            <h2>GitHub activity</h2>
+          </div>
+          <a class="section-link" href="https://github.com/chaossworks" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+        </div>
+        <p class="section-description">A little look at what I've been working on.</p>
+        <div class="graph-panel">
+          <img
+            src="https://ghchart.rshah.org/202020/chaossworks"
+            alt="GitHub contribution graph for chaossworks"
+            loading="lazy"
+            onerror="this.hidden=true;document.getElementById('graph-fallback').hidden=false;">
+          <p id="graph-fallback" hidden>Contribution graph unavailable right now. <a href="https://github.com/chaossworks">Visit GitHub ↗</a></p>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A LITTLE MORE</p>
+            <h2>About this collection</h2>
+          </div>
+        </div>
+        <p class="section-description">This is a growing record of things I build while learning, experimenting and exploring technology. I'll keep adding to it as new ideas turn into projects.</p>
+        <a class="section-link" href="https://chaossss.netlify.app/" target="_blank" rel="noopener noreferrer">Visit my personal portfolio ↗</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Made on the internet, by chaos.</span>
+      <div>
+        <a href="https://github.com/chaossworks" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/chaossworks" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+        <a href="https://chaossss.netlify.app/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+      </div>
+    </footer>
+  </div>
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
