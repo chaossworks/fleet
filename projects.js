@@ -48,7 +48,7 @@ const projects = [
     github: "https://github.com/chaossworks/PneumoClassify",
     diagram: "https://gitdiagram.com/chaossworks/PneumoClassify",
     launchDate: "2025-11-27",
-    preview: "",
+    preview: "assets/pneumoclassify.png",
     architecture: ""
   },
   {
@@ -59,7 +59,7 @@ const projects = [
     github: "https://github.com/chaossworks/crickclassify",
     diagram: "https://gitdiagram.com/chaossworks/crickclassify",
     launchDate: "2025-11-25",
-    preview: "",
+    preview: "assets/crickclassify.png",
     architecture: ""
   },
 
