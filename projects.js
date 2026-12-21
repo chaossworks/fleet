@@ -25,7 +25,7 @@ const projects = [
     url: "https://gradkit.netlify.app/",
     github: "https://github.com/chaossworks/gradkit",
     diagram: "https://gitdiagram.com/chaossworks/gradkit",
-    launchDate: "2026-12-13",
+    launchDate: "2026-12-21",
     preview: "assets/gradkit.png",
     architecture: ""
   },
